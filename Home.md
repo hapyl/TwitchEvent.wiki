@@ -1,1 +1,1 @@
-Welcome to the TwitchEvent wiki!
+[Действия](https://github.com/hapyl/TwitchEvent/wiki/Events)
